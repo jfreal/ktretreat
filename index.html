@@ -19,6 +19,7 @@
       <div class="container header-inner">
         <div class="brand">
           <a href="#about" class="brand-link">Kill Team Retreat</a>
+          <span class="brand-date small muted">April 10 - 12</span>
         </div>
         <nav aria-label="Primary">
           <ul class="nav">
@@ -44,16 +45,18 @@
       <section id="about" class="section hero">
         <div class="container">
           <h1>Kill Team Retreat</h1>
+          <div class="hero-date" aria-label="Event dates">April 10 - 12</div>
           <p class="lede">Three days, two nights of Kill Team in a relaxed retreat setting. Small GT format, great vibes, on-site lodging and meals.</p>
           <div id="pricing" class="pricing-callout" role="note" aria-label="Event pricing">
             <div class="price-tiers">
               <div class="price-chip highlight">
                 <span class="label">Early Bird</span>
-                <span class="amount">$375</span>
+                <span class="amount">$400</span>
               </div>
               <div class="price-chip">
                 <span class="label">Regular</span>
-                <span class="amount">$425</span>
+                <span class="small muted">(after 3/1)</span>
+                <span class="amount">$499</span>
               </div>
             </div>
             <p class="small">Registration includes lodging, food, and the tournament.</p>
@@ -65,6 +68,52 @@
             </a>
             <a class="btn" href="#schedule">See the schedule</a>
           </div>
+        </div>
+      </section>
+
+      <!-- Venue -->
+      <section id="venue" class="section">
+        <div class="container">
+          <h2>Venue</h2>
+          <p class="muted">Prindle Pond Conference Center</p>
+          <p>There’s nothing quite like playing Kill Team at the beautiful Prindle Pond Conference Center. Tucked away among the trees, the air is clean, the water sparkles, and the only sounds competing with dice rolls are birdsong and the breeze through the pines.</p>
+          <div class="gallery" aria-label="Hall photos">
+            <a href="img/hall/PXL_20240426_211053550.jpg" target="_blank" rel="noopener noreferrer">
+              <img src="img/hall/PXL_20240426_211053550.jpg" alt="Game hall interior with tables" loading="lazy" />
+            </a>
+            <a href="img/hall/PXL_20240426_211117880.jpg" target="_blank" rel="noopener noreferrer">
+              <img src="img/hall/PXL_20240426_211117880.jpg" alt="Game hall setup with chairs and tables" loading="lazy" />
+            </a>
+            <a href="img/hall/PXL_20240427_114526696.jpg" target="_blank" rel="noopener noreferrer">
+              <img src="img/hall/PXL_20240427_114526696.jpg" alt="Wide view of the event hall" loading="lazy" />
+            </a>
+          </div>
+          <div class="info-grid">
+            <div class="card">
+              <h3>Address</h3>
+              <address>
+                19 Harrington Road<br />
+                Charlton, MA 01507
+              </address>
+              <p class="small muted" style="margin-top: 0.5rem;">More details at the venue site.</p>
+              <div style="margin-top: 0.5rem; display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                <a class="btn" href="https://maps.google.com/?q=19+Harrington+Road+Charlton+MA+01507" target="_blank" rel="noopener noreferrer">Get Directions</a>
+                <a class="btn" href="https://www.naturesclassroom.org/prindle-pond" target="_blank" rel="noopener noreferrer">Venue Website</a>
+              </div>
+            </div>
+
+            <div class="card map-card">
+              <div class="map-wrapper" aria-label="Map to Prindle Pond Conference Center">
+                <iframe
+                  title="Map: Prindle Pond Conference Center"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  src="https://www.google.com/maps?q=19%20Harrington%20Road%20Charlton%20MA%2001507&output=embed">
+                </iframe>
+              </div>
+            </div>
+          </div>
+          
         </div>
       </section>
 
@@ -166,40 +215,6 @@
         </div>
       </section>
 
-      <!-- Venue -->
-      <section id="venue" class="section">
-        <div class="container">
-          <h2>Venue</h2>
-          <p class="muted">Prindle Pond Conference Center</p>
-
-          <div class="info-grid">
-            <div class="card">
-              <h3>Address</h3>
-              <address>
-                19 Harrington Road<br />
-                Charlton, MA 01507
-              </address>
-              <p class="small muted" style="margin-top: 0.5rem;">More details at the venue site.</p>
-              <div style="margin-top: 0.5rem; display: flex; gap: 0.5rem; flex-wrap: wrap;">
-                <a class="btn" href="https://maps.google.com/?q=19+Harrington+Road+Charlton+MA+01507" target="_blank" rel="noopener noreferrer">Get Directions</a>
-                <a class="btn" href="https://www.naturesclassroom.org/prindle-pond" target="_blank" rel="noopener noreferrer">Venue Website</a>
-              </div>
-            </div>
-
-            <div class="card map-card">
-              <div class="map-wrapper" aria-label="Map to Prindle Pond Conference Center">
-                <iframe
-                  title="Map: Prindle Pond Conference Center"
-                  loading="lazy"
-                  referrerpolicy="no-referrer-when-downgrade"
-                  src="https://www.google.com/maps?q=19%20Harrington%20Road%20Charlton%20MA%2001507&output=embed">
-                </iframe>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
       <!-- NEKT Community -->
       <section id="nekt" class="section">
         <div class="container">
@@ -282,7 +297,7 @@
                 <span>Register via Wicked Dicey</span>
               </a>
             </div>
-            <p class="muted small">Registration by Wicked Dicey. Have questions? Email us at <a href="mailto:organizer@example.com">organizer@example.com</a>.</p>
+            <p class="muted small">Registration by Wicked Dicey. Have questions? Email us at <a href="mailto:johnefarrell@gmail.com">johnefarrell@gmail.com</a>.</p>
           </div>
         </div>
       </section>
@@ -302,6 +317,7 @@
     <footer class="site-footer">
       <div class="container">
         <p class="small muted">© <span id="year"></span> Kill Team Retreat. All rights reserved.</p>
+        <p class="small">Organizer: <a href="mailto:johnefarrell@gmail.com">johnefarrell@gmail.com</a></p>
       </div>
     </footer>
 
