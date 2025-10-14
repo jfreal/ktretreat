@@ -463,6 +463,8 @@ main a:not(.btn):hover { text-decoration: underline; }
 
 /* Footer */
 .site-footer { text-align: center; padding: 2rem 0; }
+.site-footer a { color: var(--accent); }
+.site-footer a:hover { text-decoration: underline; }
 
 /* Accessibility helpers */
 .skip-link {
