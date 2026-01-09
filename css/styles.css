@@ -3,14 +3,17 @@
   --bg: #ffffff;             /* base background */
   --text: #111316;           /* near-black for readability */
   --muted: #6b7b88;          /* steel gray (muted text) */
-  --border: #e1e6ea;         /* cool light border */
-  --bone: #f3efe9;           /* bone tint from skull */
-  --steel: #556c7a;          /* steel blue-gray from plates */
+  --border: #d0e8f0;         /* light cyan border */
+  --bone: #ffffff;           /* white background */
+  --steel: #4dc9e6;          /* bright turquoise from spring image */
   --graphite: #1f2329;       /* graphite charcoal from background */
-  --surface: var(--bone);    /* alt sections use the bone tint */
-  --accent: #ff4f1f;         /* vivid Kill Team orange */
-  --accent-700: #c33a13;     /* deeper orange for hover/press */
-  --accent-rgb: 255, 79, 31; /* for translucent accent backgrounds */
+  --surface: #f8f9fa;        /* very subtle gray for alt sections */
+  --accent: #4dc9e6;         /* bright turquoise from spring sky */
+  --accent-700: #2ba5c4;     /* deeper turquoise for hover/press */
+  --accent-rgb: 77, 201, 230; /* for translucent accent backgrounds */
+  --secondary: #ff6b8a;      /* coral pink from spring image */
+  --secondary-700: #e54d6f;  /* deeper coral for hover */
+  --green: #5cb85c;          /* bright green from spring grass */
   --radius: 10px;
 }
 
@@ -34,14 +37,17 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #1f2329;         /* graphite */
-    --text: #e5e7eb;       /* light text */
-    --muted: #9aa6b2;      /* cool gray */
-    --border: #2b323a;     /* dark border */
-    --surface: #252b32;    /* raised surfaces */
-    --accent: #ff6a2b;     /* brighter orange for dark bg */
-    --accent-700: #ff4f1f; /* pressed state */
-    --accent-rgb: 255, 106, 43;
+    --bg: #ffffff;         /* white background */
+    --text: #111316;       /* near-black for readability */
+    --muted: #6b7b88;      /* steel gray (muted text) */
+    --border: #d0e8f0;     /* light cyan border */
+    --surface: #f8f9fa;    /* very subtle gray for alt sections */
+    --accent: #4dc9e6;     /* bright turquoise from spring sky */
+    --accent-700: #2ba5c4; /* deeper turquoise for hover/press */
+    --accent-rgb: 77, 201, 230;
+    --secondary: #ff6b8a;  /* coral pink from spring image */
+    --secondary-700: #e54d6f;
+    --green: #5cb85c;      /* bright green from spring grass */
   }
 }
 
@@ -149,12 +155,12 @@ p { margin-top: 0.75rem; }
 .btn:active { transform: translateY(1px); }
 
 .btn.btn-accent {
-  border-color: var(--accent);
-  background: var(--accent);
+  border-color: var(--secondary);
+  background: var(--secondary);
   color: white;
 }
 
-.btn.btn-accent:hover { background: var(--accent-700); border-color: var(--accent-700); }
+.btn.btn-accent:hover { background: var(--secondary-700); border-color: var(--secondary-700); }
 
 .btn-lg { padding: 0.8rem 1.1rem; font-weight: 600; }
 
@@ -184,64 +190,30 @@ p { margin-top: 0.75rem; }
 }
 
 /* Hero */
-.hero { text-align: center; background: var(--surface); position: relative; overflow: hidden; }
+.hero { 
+  text-align: center; 
+  background: var(--surface);
+  position: relative;
+}
 
 .hero::before {
   content: "";
   position: absolute;
   inset: 0;
-  background:
-    linear-gradient(135deg, transparent 47%, var(--accent) 47% 52%, transparent 52%),
-    linear-gradient(225deg, transparent 47%, var(--accent) 47% 52%, transparent 52%);
-  opacity: 0.06; /* subtle, adjust if you want more punch */
-  pointer-events: none;
-  z-index: 1;
-}
-
-/* Subtle dark gradient for text legibility over images */
-.hero::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(to bottom, rgba(0,0,0,0.65), rgba(0,0,0,0.5) 95%, rgba(0,0,0,0.35));
-  -webkit-backdrop-filter: blur(3px);
-  backdrop-filter: blur(1px);
-  pointer-events: none;
-  z-index: 1;
-}
-
-/* Background image layers for rotating hero */
-.hero-bg {
-  position: absolute;
-  inset: 0;
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  opacity: 0;
-  transition: opacity 600ms ease;
-  will-change: opacity;
+  background: url('../img/hero.png') bottom/cover no-repeat;
+  opacity: 0.2;
   z-index: 0;
 }
 
-.hero-bg.show { opacity: 1; }
+.hero .container {
+  position: relative;
+  z-index: 1;
+}
 
-.hero .container { position: relative; z-index: 2; }
-
-.lede { font-size: clamp(1.05rem, 1.2vw + 0.6rem, 1.25rem); color: var(--muted); max-width: 65ch; margin-inline: auto; }
+.lede { font-size: clamp(1.05rem, 1.2vw + 0.6rem, 1.25rem); color: var(--text); max-width: 65ch; margin-inline: auto; }
 
 .hero-cta { margin-top: 1rem; display: flex; gap: 0.75rem; justify-content: center; flex-wrap: wrap; }
 
-/* Improve hero legibility on darkened background */
-.hero h1 { color: #ffffff; }
-.hero .lede { color: #e5e7eb; }
-.hero .btn:not(.btn-accent) { border-color: rgba(255,255,255,0.5); color: #ffffff; }
-.hero .btn:not(.btn-accent):hover { background: rgba(255,255,255,0.1); }
-
-/* Black text shadow for better readability over imagery */
-.hero h1,
-.hero .lede {
-  text-shadow: 0 4px 18px rgba(0,0,0,1), 0 2px 8px rgba(0,0,0,0.95), 0 0 3px rgba(0,0,0,0.9);
-}
 
 /* Hero date badge */
 .hero-date {
@@ -317,7 +289,7 @@ main a:not(.btn):hover { text-decoration: underline; }
 }
 
 .checklist { list-style: none; display: grid; gap: 0.4rem; }
-.checklist li::before { content: "✔"; color: var(--accent); margin-right: 0.5rem; }
+.checklist li::before { content: "✔"; color: var(--green); margin-right: 0.5rem; }
 .checklist li { display: flex; align-items: start; gap: 0.5rem; }
 
 /* Gallery */
